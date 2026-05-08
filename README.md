@@ -1,3 +1,4 @@
+
 # ⚕️ Medical-Phi-3-Assistant: End-to-End LLM Fine-Tuning & RLHF Pipeline
 
 [![Hugging Face Spaces](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Spaces-blue)](https://huggingface.co/spaces/hruthikck/Medical-Phi-3-Assistant)
@@ -41,7 +42,7 @@ During the SFT and DPO phases, the model successfully converged, demonstrating a
 
 <img width="1440" height="811" alt="Screenshot 2026-05-08 at 2 41 27 PM" src="https://github.com/user-attachments/assets/f0e591a5-a7b9-4a99-8256-874c0a714611" />
 <img width="1440" height="811" alt="Screenshot 2026-05-08 at 2 41 06 PM" src="https://github.com/user-attachments/assets/f313f6b0-feca-40ec-abda-9b2388865d00" />
-
+<img width="1440" height="811" alt="Screenshot 2026-05-08 at 2 43 33 PM" src="https://github.com/user-attachments/assets/aafb37cf-63d5-4d51-9ac7-8e88e2638784" />
 
 
 ---
