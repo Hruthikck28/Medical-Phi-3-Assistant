@@ -39,9 +39,10 @@ To ensure the model provides helpful and safe answers, it was mathematically ali
 ## 📈 Training Results
 During the SFT and DPO phases, the model successfully converged, demonstrating a steady decrease in loss. 
 
-*(Note: Add the screenshots of your Weights & Biases loss curves here)*
-* `<img src="path/to/your/sft-loss-screenshot.png" width="400"/>`
-* `<img src="path/to/your/dpo-loss-screenshot.png" width="400"/>`
+<img width="1440" height="811" alt="Screenshot 2026-05-08 at 2 41 27 PM" src="https://github.com/user-attachments/assets/f0e591a5-a7b9-4a99-8256-874c0a714611" />
+<img width="1440" height="811" alt="Screenshot 2026-05-08 at 2 41 06 PM" src="https://github.com/user-attachments/assets/f313f6b0-feca-40ec-abda-9b2388865d00" />
+
+
 
 ---
 
